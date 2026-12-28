@@ -49,5 +49,5 @@ A base em desenvolvimento me ajuda a automatizar rotinas e entender o sistema do
 ## 📈 Estatísticas do GitHub
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ColombiniP&hide=html,css&theme=chartreuse-dark&layout=compact&langs_count=8&hide_title=true" width="65%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ColombiniP&theme=chartreuse_dark" width="65%"/>
 </div>
